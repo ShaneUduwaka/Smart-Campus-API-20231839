@@ -1,0 +1,17 @@
+com\smartcampus\exceptions\mappers\SensorUnavailableMapper.class
+com\smartcampus\filters\LoggingFilter.class
+com\smartcampus\exceptions\LinkedResourceNotFoundException.class
+com\smartcampus\Main.class
+com\smartcampus\models\SensorReading.class
+com\smartcampus\exceptions\RoomNotEmptyException.class
+com\smartcampus\models\Room.class
+com\smartcampus\exceptions\mappers\RoomNotEmptyMapper.class
+com\smartcampus\exceptions\SensorUnavailableException.class
+com\smartcampus\models\Sensor.class
+com\smartcampus\data\DataStore.class
+com\smartcampus\exceptions\mappers\GlobalExceptionMapper.class
+com\smartcampus\exceptions\mappers\LinkedResourceNotFoundMapper.class
+com\smartcampus\resources\RoomResource.class
+com\smartcampus\resources\SensorReadingResource.class
+com\smartcampus\resources\SensorResource.class
+com\smartcampus\resources\DiscoveryResource.class
